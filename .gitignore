@@ -1,0 +1,17 @@
+/.idea
+/.vscode
+/.vs
+/Binaries
+/Build
+/DerivedDataCache
+/Intermediate
+/Platforms
+/Plugins
+/Saved
+/Script
+/*.xcworkspace
+/*.sln
+/*.sln.DotSettings.user
+/*.uproject.DotSettings.user
+/.vsconfig
+.DS_Store
